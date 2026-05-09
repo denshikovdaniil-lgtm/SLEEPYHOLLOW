@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+}
+
+/* ===== Левое боковое меню ===== */
+
+.sidebar {
+    width: 230px;
+    background: #1d1d1d;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.sidebar a:hover {
+    background: #333;
+}
+
+/* ===== Верхняя панель (только маленькая) ===== */
+
+header {
+    margin-left: 230px;
+    width: calc(100% - 230px);
+    background: #222;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: flex-end;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+/* ===== Контент ===== */
+
+main {
+    margin-left: 230px;
+    margin-top: 80px; /* чтобы не залезало под хедер */
+    max-width: 900px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.main-img, .entry-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.son-entry {
+    padding: 15px;
+    background: #f9f9f9;
+    border-left: 5px solid #444;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.son-number {
+    font-weight: bold;
+    color: #222;
+    display: block;
+    margin-bottom: 8px;
+}

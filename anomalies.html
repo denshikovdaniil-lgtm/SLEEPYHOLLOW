@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Аномалии С.О.Н.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Вики С.О.Н.</div>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="universes.html">Вселенные</a>
+        <a href="characters.html">Персонажи</a>
+        <a href="about.html">О проекте</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Аномалии С.О.Н.</h1>
+    <p>В этом разделе можно добавлять описания необычных объектов, но без опасных или вредных инструкций.</p>
+<main>
+    <h1>Аномалии С.О.Н.</h1>
+
+    <div class="son-item son-entry">
+        <span class="son-number"></span>
+        <p><b>Название:</b> Пример объекта</p>
+        <p><b>Описание:</b> Здесь ты можешь написать описание аномалии.</p>
+    </div>
+
+    <div class="son-item son-entry">
+        <span class="son-number"></span>
+        <p><b>Название:</b> Ещё один объект</p>
+        <p><b>Описание:</b> Второе описание.</p>
+    </div>
+
+</main>
+
+</body>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const items = document.querySelectorAll(".son-item");
+
+    items.forEach((item, index) => {
+        let num = String(index + 1).padStart(3, "0");
+        item.querySelector(".son-number").textContent = СОН-${num};
+    });
+});
+</script>
+</html>
